@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>OdontoVision AI</title>
+
+    <link rel="stylesheet"
+    href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>
+                🦷 OdontoVision AI
+            </h2>
+
+            <p>
+                AI Powered Oral Pathology
+            </p>
+
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="chatbot.html">
+                    AI Chatbot
+                </a>
+            </li>
+
+            <li>
+                <a href="pdf.html">
+                    PDF Upload
+                </a>
+            </li>
+
+            <li>
+                <a href="quiz.html">
+                    Quiz Generator
+                </a>
+            </li>
+
+            <li>
+                <a href="quiz.html">
+                    Solve Quiz
+                </a>
+            </li>
+
+            <li>
+                <a href="reports.html">
+                    Performance Reports
+                </a>
+            </li>
+
+            <li>
+                <a href="ar.html">
+                    AR Learning
+                </a>
+            </li>
+
+            <li>
+                <a href="models.html">
+                    3D Models
+                </a>
+            </li>
+
+            <li>
+                <a href="detection.html">
+                    Disease Detection
+                </a>
+            </li>
+
+            <li>
+                <a href="faculty.html">
+                    Faculty Login
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main>
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text"
+                placeholder="Search pathology topics...">
+
+            </div>
+
+            <div class="top-icons">
+
+                <div class="icon-box">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                </div>
+
+                <div class="icon-box">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </div>
+
+                <div class="profile-box">
+
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+
+                    <div>
+
+                        <h4>
+                            Bisma Amjad
+                        </h4>
+
+                        <p>
+                            Dental Student
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- TITLE -->
+
+        <h1>
+            Odontogenic Oral Pathology Dashboard
+        </h1>
+
+        <!-- CARDS -->
+
+        <div class="cards">
+
+            <!-- CHATBOT -->
+
+            <a href="chatbot.html" class="card-link">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-robot"></i>
+
+                    <h3>
+                        AI Chatbot
+                    </h3>
+
+                    <p>
+                        Ask questions about oral pathology
+                    </p>
+
+                    <div class="chat-box">
+
+                        <div class="message user">
+                            What is leukoplakia?
+                        </div>
+
+                        <div class="message bot">
+                            Leukoplakia is a white patch inside the oral cavity.
+                        </div>
+
+                        <div class="message user">
+                            What causes oral cancer?
+                        </div>
+
+                        <div class="message bot">
+                            Tobacco and alcohol are common causes.
+                        </div>
+
+                    </div>
+
+                    <button>
+                        Open Chat
+                    </button>
+
+                </div>
+
+            </a>
+
+            <!-- PDF -->
+
+            <a href="pdf.html" class="card-link">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-file-pdf"></i>
+
+                    <h3>
+                        PDF Upload
+                    </h3>
+
+                    <p>
+                        Upload pathology notes and lecture files.
+                    </p>
+
+                    <div class="upload-box">
+
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                        <p id="file-name">
+                            Oral_Pathology_Notes.pdf Uploaded
+                        </p>
+
+                        <input type="file"
+                        id="pdf-upload"
+                        hidden>
+
+                        <button class="select-btn">
+                            Select PDF
+                        </button>
+
+                    </div>
+
+                    <button>
+                        Upload PDF
+                    </button>
+
+                </div>
+
+            </a>
+
+            <!-- QUIZ -->
+
+            <a href="quiz.html" class="card-link">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-brain"></i>
+
+                    <h3>
+                        Quiz Generator
+                    </h3>
+
+                    <p>
+                        Generate MCQs from uploaded PDF notes.
+                    </p>
+
+                    <div class="quiz-preview">
+
+                        <p>
+                            ✅ 25 MCQs Generated
+                        </p>
+
+                        <p>
+                            ✅ AI Based Questions
+                        </p>
+
+                        <p>
+                            ✅ Topic Difficulty Levels
+                        </p>
+
+                    </div>
+
+                    <button>
+                        Generate Quiz
+                    </button>
+
+                </div>
+
+            </a>
+
+            <!-- SOLVE QUIZ -->
+
+            <a href="quiz.html" class="card-link">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-circle-question"></i>
+
+                    <h3>
+                        Solve Quiz
+                    </h3>
+
+                    <p>
+                        Attempt quizzes and improve knowledge.
+                    </p>
+
+                    <div class="quiz-preview">
+
+                        <h4>
+                            Which lesion appears as a white patch in oral cavity?
+                        </h4>
+
+                        <div class="option">
+                            Leukoplakia
+                        </div>
+
+                        <div class="option">
+                            Melanoma
+                        </div>
+
+                        <div class="option">
+                            Fibroma
+                        </div>
+
+                        <div class="option">
+                            Papilloma
+                        </div>
+
+                        <br>
+
+                        <p>
+                            Current Score: 8/10
+                        </p>
+
+                    </div>
+
+                    <button>
+                        Start Quiz
+                    </button>
+
+                </div>
+
+            </a>
+
+            <!-- REPORTS -->
+
+            <a href="reports.html" class="card-link">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    <h3>
+                        Performance Reports
+                    </h3>
+
+                    <p>
+                        View student quiz reports and scores.
+                    </p>
+
+                    <div class="progress-bar">
+
+                        <div class="progress"></div>
+
+                    </div>
+
+                    <h4>
+                        Accuracy: 92%
+                    </h4>
+
+                    <br>
+
+                    <p>
+                        Total Quizzes Attempted: 18
+                    </p>
+
+                    <p>
+                        Highest Score: 98%
+                    </p>
+
+                </div>
+
+            </a>
+
+            <!-- 3D -->
+
+            <a href="models.html" class="card-link">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-cube"></i>
+
+                    <h3>
+                        3D Dental Models
+                    </h3>
+
+                    <p>
+                        Interactive 3D dental anatomy learning.
+                    </p>
+
+                    <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?q=80&w=1000&auto=format&fit=crop"
+                    class="card-image">
+
+                    <button>
+                        Open 3D Model
+                    </button>
+
+                </div>
+
+            </a>
+
+            <!-- AR -->
+
+            <a href="ar.html" class="card-link">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-vr-cardboard"></i>
+
+                    <h3>
+                        AR Learning
+                    </h3>
+
+                    <p>
+                        AR based preparation for pathology topics.
+                    </p>
+
+                    <img src="https://images.unsplash.com/photo-1588776814546-bc2c6a7d5f93?q=80&w=1000&auto=format&fit=crop"
+                    class="card-image">
+
+                    <button>
+                        Start AR
+                    </button>
+
+                </div>
+
+            </a>
+
+            <!-- DISEASE -->
+
+            <a href="detection.html" class="card-link">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-microscope"></i>
+
+                    <h3>
+                        Disease Detection
+                    </h3>
+
+                    <p>
+                        AI oral disease prediction system.
+                    </p>
+
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1000&auto=format&fit=crop"
+                    class="card-image">
+
+                    <div class="prediction">
+
+                        Prediction: Leukoplakia
+
+                        <br><br>
+
+                        Confidence Score: 94%
+
+                    </div>
+
+                </div>
+
+            </a>
+
+            <!-- FACULTY -->
+
+            <a href="faculty.html" class="card-link">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-user-doctor"></i>
+
+                    <h3>
+                        Faculty Login
+                    </h3>
+
+                    <p>
+                        Faculty can monitor quiz performance and reports.
+                    </p>
+
+                    <div class="faculty-panel">
+
+                        <div class="faculty-item">
+
+                            <span>
+                                Total Students
+                            </span>
+
+                            <strong>
+                                120
+                            </strong>
+
+                        </div>
+
+                        <div class="faculty-item">
+
+                            <span>
+                                Average Quiz Score
+                            </span>
+
+                            <strong>
+                                89%
+                            </strong>
+
+                        </div>
+
+                        <div class="faculty-item">
+
+                            <span>
+                                Active Users
+                            </span>
+
+                            <strong>
+                                78
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                    <button>
+                        Open Faculty Panel
+                    </button>
+
+                </div>
+
+            </a>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
